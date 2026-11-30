@@ -1,0 +1,6 @@
+{
+  "name": "অন্যরকম আইটি কম্পিউটার ট্রেনিং সেন্টার | ONNOROKOM IT",
+  "description": "বিশ্বনাথ, সিলেটে অবস্থিত অন্যরকম আইটি কম্পিউটার ট্রেনিং সেন্টারের অফিসিয়াল ওয়েবসাইট ও প্রশিক্ষণ কেন্দ্র ব্যবস্থাপনা সিস্টেম (CEO: MUHAMMAD HIRA)।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
